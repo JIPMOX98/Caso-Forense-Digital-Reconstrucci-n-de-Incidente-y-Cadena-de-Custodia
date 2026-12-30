@@ -1,5 +1,4 @@
-# Caso-Forense-Digital-Reconstrucci-n-de-Incidente-y-Cadena-de-Custodia
-Investigación forense digital (DFIR): adquisición, cadena de custodia, integridad (SHA-256), línea de tiempo y análisis de artefactos con enfoque OPSEC.
+
 # DFIR — Investigación de Incidente (Red, Memoria y Registro)
 
 Examen final de **Análisis Forense** (Universidad Mayor). Selección de evidencias clave para entrevista técnica: acceso expuesto, actividad FTP, inyección en memoria, C2 y trazabilidad de ejecución.
